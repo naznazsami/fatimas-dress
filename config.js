@@ -13,6 +13,9 @@ window.INVITATION_CONFIG = {
   // MAX_GUESTS_PER_PHONE in the Apps Script (Code.gs) to the same number.
   MAX_GUESTS_PER_PHONE: 1,
 
+  // Instagram name shown on the mirror slide, without the @.
+  INSTAGRAM: 'fatimas_dress',
+
   // Shop location, used by the directions button.
   LATITUDE: 36.174028,
   LONGITUDE: 44.057806,

@@ -16,6 +16,9 @@ window.INVITATION_CONFIG = {
   // Instagram name shown on the mirror slide, without the @.
   INSTAGRAM: 'fatimas_dress',
 
+  // Address in words, shown on the location slide and after registering.
+  ADDRESS: 'جوت سایدی منارە، بەرامبەر بینای G، بازاڕی BCE',
+
   // Shop location, used by the directions button.
   LATITUDE: 36.174028,
   LONGITUDE: 44.057806,
